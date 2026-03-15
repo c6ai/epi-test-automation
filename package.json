@@ -25,7 +25,7 @@
   },
   "dependencies": {
     "chai": "^4.3.6",
-    "chromedriver": "^102.0.0",
+    "chromedriver": "^146.0.3",
     "moment": "^2.29.1",
     "random-country": "^1.0.1",
     "webdriverio": "^7.16.14"
